@@ -1,0 +1,2 @@
+PASS: Activity automatic playback and empty-source skip, real HTTP 404 automatic fallback, manual source switch without repeated search, in-player episode tab, real MP4 Media3 preparation, streaming first source before EOF, session race, empty-detail recovery, fixed server migration, origin scope, relative URL, redirect, Range, ignored Range, HLS speed probe, no-referrer.
+

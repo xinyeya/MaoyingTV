@@ -1,0 +1,2 @@
+PASS: old trust-store supplementation with public roots, unknown certificate rejection, hostname verification retained, detail-first flow, failed probe manual playback, fullscreen without sidebar, manual source switch without repeated search, playback error returns to manual selection, real MP4 rendering, streaming first source before EOF, session race, empty-detail recovery, redirect, Range, HLS probe, no-referrer.
+

@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+local.properties
+*.jks
+
+.idea/
+*.iml
+*.keystore
+release/
+test-evidence/*.png
+test-evidence/*.jpg
+test-evidence/*.xml
+test-evidence/*.log
+test-evidence/*.json
