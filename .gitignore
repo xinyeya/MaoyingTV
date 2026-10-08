@@ -6,9 +6,15 @@ local.properties
 .idea/
 *.iml
 *.keystore
+signing/*
+keystore.properties
 release/
 test-evidence/*.png
 test-evidence/*.jpg
 test-evidence/*.xml
 test-evidence/*.log
 test-evidence/*.json
+
+# Explicitly tracked release signing for this private repository
+!signing/maoying-release.jks
+!signing/keystore.properties
